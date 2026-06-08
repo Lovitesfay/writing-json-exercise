@@ -1,0 +1,53 @@
+[
+   {
+      "firstName":"Gumball",
+      "age":22,
+      "city":"garland",
+      "likesCoffee":false,
+      "favoritemovies":[
+         "fast and furious",
+         "break out",
+         "lion king"
+      ],
+      "pet":{
+         "name":"junior",
+         "animal":"dog",
+         "age":7,
+         "vaccinated":true
+      }
+   },
+   {
+      "firstName":"Gumball",
+      "age":22,
+      "city":"garland",
+      "likesCoffee":false,
+      "favoritemovies":[
+         "fast and furious",
+         "break out",
+         "lion king"
+      ],
+      "pet":{
+         "name":"junior",
+         "animal":"dog",
+         "age":7,
+         "vaccinated":true
+      }
+   },
+   {
+      "firstName":"Gumball",
+      "age":22,
+      "city":"garland",
+      "likesCoffee":false,
+      "favoritemovies":[
+         "fast and furious",
+         "break out",
+         "lion king"
+      ],
+      "pet":{
+         "name":"junior",
+         "animal":"dog",
+         "age":7,
+         "vaccinated":true
+      }
+   }
+]
